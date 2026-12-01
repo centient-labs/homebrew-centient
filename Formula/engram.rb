@@ -6,7 +6,7 @@ require "json"
 class Engram < Formula
   desc "Local memory daemon for AI agents — embedded PostgreSQL + pgvector + ONNX embeddings"
   homepage "https://github.com/centient-labs/engram-server"
-  version "0.101.0"
+  version "0.102.0"
   # license - TBD
 
   # One release serves two platforms, so the url/sha256 pair lives in a
@@ -52,7 +52,7 @@ class Engram < Formula
 
     on_arm do
       url "https://github.com/centient-labs/homebrew-centient/releases/download/engram-v#{version}/engram-macos-arm64.tar.gz"
-      sha256 "5a67ab048a6b7662405842e31b40a0c308d75c3ac2f25785b37ce16e52842392"
+      sha256 "f062481a92b947959b9450cca1cc2366dfc4aeb921c3289388c7938072832394"
     end
   end
 
@@ -61,7 +61,7 @@ class Engram < Formula
 
     on_intel do
       url "https://github.com/centient-labs/homebrew-centient/releases/download/engram-v#{version}/engram-linux-x64.tar.gz"
-      sha256 "f7306f2e38bffd7039a49191f25af7b5e1a88cab8431b35f753d90dcb9a15c31"
+      sha256 "abb0f7aee31182e6a0adfb44e43dd486ae9e716303c06f911b0104a4954d4034"
     end
   end
 
